@@ -1,6 +1,6 @@
 // Google Analytics 4, loaded only after the visitor accepts cookies.
 // Paste the Measurement ID (G-XXXXXXXXXX) below. While it is empty, nothing loads and no banner shows.
-const GA_ID = "";
+const GA_ID = "G-DNKETCFQK7";
 
 (() => {
   if (!GA_ID) return;
