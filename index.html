@@ -5,11 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vamsi Tadakamalla: public-sector modernization and AI</title>
 <meta name="description" content="Public-sector modernization, technical pre-sales, and AI training, governance and strategy.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://vadv97.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vamsi Tadakamalla: public-sector modernization and AI">
+<meta property="og:description" content="Public-sector modernization, technical pre-sales, and AI training, governance and strategy.">
+<meta property="og:url" content="https://vadv97.github.io/">
+<meta property="og:image" content="https://vadv97.github.io/og.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="preload" href="fonts/hanken-grotesk.woff" as="font" type="font/woff" crossorigin>
 <script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="site.css?v=3">
+<link rel="stylesheet" href="site.css?v=7">
+<script src="analytics.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -65,9 +72,9 @@
           <tr><th scope="col" class="num">Figure</th><th scope="col">What changed</th><th scope="col">For</th><th scope="col">My part</th></tr>
         </thead>
         <tbody>
-          <tr class="is-lead"><td class="num">1.5K+</td><th scope="row">Accounts moved off a legacy database onto a new system of record</th><td data-label="For">A state agency</td><td data-label="My part">Led UAT and go-live</td></tr>
-          <tr><td class="num"><span class="up" aria-hidden="true">&uarr;</span> 83.7%</td><th scope="row">Faster turnaround on a core internal workflow, from 10 business days to 1.63 against a target of 6</th><td data-label="For">OGx Consulting</td><td data-label="My part">Rebuilt the internal process</td></tr>
-          <tr><td class="num">$7M+</td><th scope="row">Pipeline value over 40+ opportunities, $4M+ in submitted proposals</th><td data-label="For">Public-sector buyers</td><td data-label="My part">Technical sections, scope and pricing</td></tr>
+          <tr class="is-lead"><td class="num"><a class="num__link" href="case/legacy-to-cloud.html" data-track="figure 1.5K+" aria-label="1.5K+: read the case study">1.5K+</a></td><th scope="row">Accounts moved off a legacy database onto a new system of record</th><td data-label="For">A state agency</td><td data-label="My part">Led UAT and go-live</td></tr>
+          <tr><td class="num"><a class="num__link" href="#contact" data-track="figure 83.7%" aria-label="83.7%: ask me about it"><span class="up" aria-hidden="true">&uarr;</span> 83.7%</a></td><th scope="row">Faster turnaround on a core internal workflow, from 10 business days to 1.63 against a target of 6</th><td data-label="For">OGx Consulting</td><td data-label="My part">Rebuilt the internal process</td></tr>
+          <tr><td class="num"><a class="num__link" href="#contact" data-track="figure $7M+" aria-label="$7M+: ask me about it">$7M+</a></td><th scope="row">Pipeline value over 40+ opportunities, $4M+ in submitted proposals</th><td data-label="For">Public-sector buyers</td><td data-label="My part">Technical sections, scope and pricing</td></tr>
         </tbody>
       </table>
       <details class="more">
@@ -76,8 +83,8 @@
           <colgroup><col class="c-fig"><col class="c-what"><col class="c-for"><col class="c-part"></colgroup>
           <thead class="visually-hidden"><tr><th scope="col">Figure</th><th scope="col">What changed</th><th scope="col">For</th><th scope="col">My part</th></tr></thead>
           <tbody>
-            <tr><td class="num">1,040 h</td><th scope="row">Hours a year per analyst, freed from manual spreadsheets by a Google Cloud migration</th><td data-label="For">A state gaming regulator</td><td data-label="My part">Managed scope and transition</td></tr>
-            <tr><td class="num">1,100+</td><th scope="row">Staff in scope of a 14-session AI literacy curriculum</th><td data-label="For">A county government</td><td data-label="My part">Designed it</td></tr>
+            <tr><td class="num"><a class="num__link" href="case/cloud-data-pipeline.html" data-track="figure 1,040 h" aria-label="1,040 h: read the case study">1,040 h</a></td><th scope="row">Hours a year per analyst, freed from manual spreadsheets by a Google Cloud migration</th><td data-label="For">A state gaming regulator</td><td data-label="My part">Managed scope and transition</td></tr>
+            <tr><td class="num"><a class="num__link" href="case/ai-adoption.html" data-track="figure 1,100+" aria-label="1,100+: read the case study">1,100+</a></td><th scope="row">Staff in scope of a 14-session AI literacy curriculum</th><td data-label="For">A county government</td><td data-label="My part">Designed it</td></tr>
             <tr><td class="num word">APIs</td><th scope="row">Pipeline automation that replaces manual file downloads</th><td data-label="For">A state agency</td><td data-label="My part">Project manager</td></tr>
           </tbody>
         </table>
@@ -220,7 +227,7 @@
 <footer class="close" id="contact">
   <div class="container close__in">
     <div class="close__head">
-      <img class="close__photo" src="headshot.jpg" width="640" height="640" alt="Vamsi Tadakamalla" decoding="async">
+      <img class="close__photo" src="headshot.jpg" width="192" height="192" alt="Vamsi Tadakamalla" loading="lazy" decoding="async">
       <div class="close__cta">
         <p class="close__line">Get in touch!</p>
         <div class="close__actions">
@@ -246,8 +253,10 @@ document.querySelectorAll(".panel__toggle").forEach(b => {
   b.addEventListener("click", () => set(b.getAttribute("aria-expanded") !== "true"));
   panel.openPanel = () => set(true);
 });
+const openHash = () => { try { document.querySelector(location.hash)?.closest(".panel")?.openPanel?.(); } catch {} };
 document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", () => document.querySelector(a.getAttribute("href"))?.closest(".panel")?.openPanel?.()));
-document.querySelectorAll(".tile").forEach(t => t.addEventListener("click", e => { e.preventDefault(); document.getElementById(t.dataset.dialog).showModal(); }));
+window.addEventListener("hashchange", openHash); if (location.hash) openHash();
+document.querySelectorAll(".tile").forEach(t => { t.setAttribute("aria-haspopup", "dialog"); t.addEventListener("click", e => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; e.preventDefault(); document.getElementById(t.dataset.dialog).showModal(); }); });
 document.querySelectorAll("dialog").forEach(d => d.addEventListener("click", e => { if (e.target === d) d.close(); }));
 const map = document.getElementById("map");
 if (map) {
@@ -306,7 +315,7 @@ if (map) {
   });
   svg.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") { held = true; clearTimeout(timer); } });
   svg.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") resume(hot ? 4000 : 1200); });
-  document.addEventListener("keydown", e => { if (e.key === "Escape" && hot) { held = true; clearTimeout(timer); reset(); document.activeElement?.blur?.(); } });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && hot && map.contains(document.activeElement)) { held = true; clearTimeout(timer); reset(); } });
   document.addEventListener("visibilitychange", () => { if (!document.hidden && started && !hot) next(); });
 
   const start = () => {
@@ -323,6 +332,21 @@ if (map) {
     }), { threshold: 0.35 }).observe(map);
   } else { visible = true; start(); }
 }
+</script>
+<script>
+// Links that point to #contact make the booking link and icons celebrate when the section arrives.
+(() => {
+  const close = document.getElementById("contact");
+  const cheer = () => {
+    close.classList.remove("is-cheer"); void close.offsetWidth; close.classList.add("is-cheer");
+    setTimeout(() => close.classList.remove("is-cheer"), 2600);
+  };
+  document.addEventListener("click", e => {
+    if (!e.target.closest('a[href="#contact"]')) return;
+    new IntersectionObserver(([en], io) => { if (en.isIntersecting) { io.disconnect(); setTimeout(cheer, 250); } }, { threshold: 0.6 })
+      .observe(close.querySelector(".close__actions"));
+  });
+})();
 </script>
 </body>
 </html>
