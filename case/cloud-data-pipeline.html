@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automating a state regulator&#8217;s data on Google Cloud: case study, Vamsi Tadakamalla</title>
+<meta name="description" content="Case study: moving a state regulator's manual spreadsheet consolidation to automated pipelines on Google Cloud.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="../site.css?v=2">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <nav class="container bar__in" aria-label="Main">
+    <a class="wordmark" href="../index.html" aria-label="Vamsi Tadakamalla, home">Vamsi Tadakamalla</a>
+    <ul class="bar__links">
+      <li class="bar__text"><a href="../index.html#record">Work</a></li>
+      <li class="bar__text"><a href="../index.html#talks">Workshops</a></li>
+      <li class="bar__text"><a href="../index.html#tools">Resources</a></li>
+      <li><a class="bar__icon" href="https://www.linkedin.com/in/vamsiadvait" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></a></li>
+      <li><a class="bar__icon" href="https://github.com/vadv97" aria-label="GitHub"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a></li>
+      <li><a class="bar__icon" href="mailto:tvamsi.work@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.3V17h16V7.3l-8 5.6zM5.4 7 12 11.6 18.6 7z"/></svg></a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main" class="case">
+  <article class="container case__in">
+    <a class="case__back" href="../index.html">&larr; All work</a>
+    <p class="case__k">Case study &middot; Cloud data</p>
+    <h1>Automating a state regulator&#8217;s data on Google Cloud</h1>
+    <dl class="case__facts"><dt>Client</dt><dd>A state regulator</dd><dt>Platform</dt><dd>Google Cloud: BigQuery, Cloud Functions, SFTP ingestion</dd><dt>My role</dt><dd>Solutions Engineer</dd></dl>
+    <h2>The problem</h2>
+    <p>Analysts spent about 4 hours a day consolidating source spreadsheets by hand.</p>
+    <h2>What I did</h2>
+    <ul>
+      <li>Managed the solution scope, transition planning, error-handling procedures, process documentation and performance tracking for the migration to Google Cloud.</li>
+      <li>Configured and managed the SFTP transfers that bring source files in.</li>
+      <li>The delivered system runs BigQuery stored procedures, scheduled dedupe and standardization routines, and templated Cloud Functions in place of the manual work.</li>
+    </ul>
+    <h2>Outcome</h2>
+    <p class="case__figure">1,040 hours a year</p>
+    <p>per analyst, about 4 hours a day, no longer spent on manual processing. I co-presented the result at a statewide digital-services conference beside the client&#8217;s Data Governance and Operations Director.</p>
+    <h2>After go-live</h2>
+    <p>In a second phase, I delivered knowledge transfer to the client&#8217;s technical staff on Cloud Function creation, BigQuery stored procedures and monitoring.</p>
+  </article>
+</main>
+</body>
+</html>
